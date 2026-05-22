@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>David Effanga — Full-Stack Web Developer</title>
+<meta name="description" content="Full-Stack Web Developer with 4+ years of experience building scalable web applications, custom CMS platforms, and responsive user interfaces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="mouse-glow" id="mouseGlow"></div>
+<div class="bg-orbs"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+<button class="back-top" id="backTop">↑</button>
+
+<nav id="navbar">
+  <div class="nav-logo">DE<span style="color:var(--purple-light)">.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#skills" class="nav-link">Skills</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#experience" class="nav-link">Experience</a></li>
+    <li><a href="#education" class="nav-link">Education</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Hire Me</a>
+  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#experience" onclick="closeMobile()">Experience</a>
+  <a href="#education" onclick="closeMobile()">Education</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="particles"></canvas>
+  <div class="hero-grid-bg"></div>
+  <div class="hero-inner">
+    <div class="hero-badge reveal"><span class="hero-badge-dot"></span>Open to opportunities · 2026</div>
+    <h1 class="hero-heading reveal reveal-delay-1">
+      <span class="line">Hi, I'm David</span>
+      <span class="line line-purple">Effanga.</span>
+      <span class="line" style="font-size:55%;color:var(--text-secondary);font-weight:400;margin-top:0.4rem;display:block;">Full-Stack Web Developer</span>
+    </h1>
+    <div class="typewriter-wrap reveal reveal-delay-2">
+      <span class="typewriter"><span id="typed"></span><span class="cursor-blink">█</span></span>
+    </div>
+    <p class="hero-desc reveal reveal-delay-2">4+ years delivering scalable web apps, custom CMS platforms, and role-based systems for NGOs, educational institutions, and commercial organisations — from concept through deployment.</p>
+    <div class="hero-cta reveal reveal-delay-3">
+      <a href="#projects" class="btn-primary">View My Work <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      <a href="#contact" class="btn-secondary">Let's Talk <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></a>
+    </div>
+    <div class="hero-stats reveal reveal-delay-4">
+      <div><div class="stat-num">4+</div><div class="stat-label">Years Experience</div></div>
+      <div><div class="stat-num">5+</div><div class="stat-label">Live Projects</div></div>
+      <div><div class="stat-num">100+</div><div class="stat-label">Students Taught</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="about-image-frame">
+          <div class="about-avatar"><img src="dave.png" style="width:200%; border-radius:50%;"></div>
+          <div class="about-avatar-name">David Effanga</div>
+          <div class="about-avatar-role">Web Developer · Instructor · Calabar, NG</div>
+          <div class="about-decor about-decor-1">✦ &nbsp;Open to remote roles</div>
+          <div class="about-decor about-decor-2">◈ &nbsp;B.Sc. Computer Science</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label reveal">About Me</div>
+        <h2 class="section-title reveal reveal-delay-1">Building systems that <span class="gradient-text">actually work</span></h2>
+        <p class="reveal reveal-delay-2">I'm a Full-Stack Web Developer with 4+ years of experience delivering production-ready applications for NGOs, educational institutions, and commercial clients. My stack centres on PHP, MySQL, and modern JavaScript — with a strong eye for responsive UI and secure backend architecture.</p>
+        <p class="reveal reveal-delay-2">Beyond code, I serve as a frontend instructor at Pacific Computer & Management College in Calabar, where I've taught 100+ students and improved project completion rates by 45%. I believe great software is as much about empowering people as it is about clean code.</p>
+        <div class="tech-tags reveal reveal-delay-3">
+          <span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">JavaScript (ES6)</span>
+          <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">PostgreSQL</span>
+          <span class="tech-tag">REST APIs</span><span class="tech-tag">RBAC</span><span class="tech-tag">Git / GitHub</span>
+          <span class="tech-tag">Apache</span><span class="tech-tag">cPanel Hosting</span><span class="tech-tag">Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-label reveal">Expertise</div>
+    <h2 class="section-title reveal reveal-delay-1">Skills & <span class="gradient-text">Technologies</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal reveal-delay-1" data-skill="90">
+        <div class="skill-icon">🖥️</div>
+        <div class="skill-name">Frontend Development</div>
+        <div class="skill-desc">HTML5, CSS3, JavaScript ES6, CSS Grid, Flexbox, scroll animations, and polished UI transitions.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        <div class="skill-pct">90%</div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2" data-skill="88">
+        <div class="skill-icon">⚙️</div>
+        <div class="skill-name">Backend Development</div>
+        <div class="skill-desc">PHP, REST APIs, session management, role-based access control, and secure authentication systems.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        <div class="skill-pct">88%</div>
+      </div>
+      <div class="skill-card reveal reveal-delay-3" data-skill="85">
+        <div class="skill-icon">🗄️</div>
+        <div class="skill-name">Database Design</div>
+        <div class="skill-desc">MySQL, PostgreSQL — data modelling, schema architecture, and optimized query performance.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        <div class="skill-pct">85%</div>
+      </div>
+      <div class="skill-card reveal reveal-delay-1" data-skill="80">
+        <div class="skill-icon">🚀</div>
+        <div class="skill-name">Deployment & Hosting</div>
+        <div class="skill-desc">Apache, cPanel, VS Code, Git/GitHub — managing the full lifecycle from dev to production.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        <div class="skill-pct">80%</div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2" data-skill="82">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">UI / Responsive Design</div>
+        <div class="skill-desc">Pixel-perfect responsive layouts, animation-driven interactions, and visually engaging user interfaces.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        <div class="skill-pct">82%</div>
+      </div>
+      <div class="skill-card reveal reveal-delay-3" data-skill="78">
+        <div class="skill-icon">📊</div>
+        <div class="skill-name">Data Analysis</div>
+        <div class="skill-desc">Advanced Excel, financial data cleaning and reconciliation, analytical reporting for institutional clients.</div>
+        <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+        <div class="skill-pct">78%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-label reveal">Work</div>
+    <h2 class="section-title reveal reveal-delay-1">Featured <span class="gradient-text">Projects</span></h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-featured">Live</div>
+        <div class="project-img"><div class="project-img-inner" style="background:linear-gradient(135deg,#0d1f0d,#1a3d1a);"><img src="GDGI.png" alt="" style="margin-top:40px;" width="100%"></div></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">PHP</span><span class="project-tag">MySQL</span><span class="project-tag">HTML5</span><span class="project-tag">CSS3</span><span class="project-tag">JavaScript</span></div>
+          <div class="project-title">GDGI — Global Disabilities Green Initiative</div>
+          <div class="project-desc">Full-stack NGO website with a custom CMS blog and admin dashboard. Enables staff to publish updates, manage projects, and maintain content independently — zero technical support required.</div>
+          <div class="project-links"><a href="https://globaldisabilitiesgi.com" target="_blank" class="project-link">Live Site →</a></div>
+        </div>
+      </div>
+
+
+      <div class="project-card reveal reveal-delay-3">
+        <div class="project-featured">Live</div>
+        <div class="project-img"><div class="project-img-inner" style="background:linear-gradient(135deg,#1a1208,#3d2c10);"><img src="submit.png" width="100%" alt=""  style="margin-top: 13px;"></div></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">HTML5</span><span class="project-tag">CSS3</span><span class="project-tag">JavaScript</span></div>
+          <div class="project-title">Summit Estate — Corporate Website</div>
+          <div class="project-desc">Responsive commercial real estate website featuring property listings, client engagement tools, testimonials, company statistics, and a fully functional contact form.</div>
+          <div class="project-links"><a href="https://xaviaxalee.github.io/submitEstate/" target="_blank" class="project-link">Live Site →</a></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-img"><div class="project-img-inner" style="background:linear-gradient(135deg,#0a0a20,#1a1050);"><img src="3aru.png" width="100%"></div></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">HTML5</span><span class="project-tag">CSS3</span><span class="project-tag">JavaScript</span></div>
+          <div class="project-title">3ARU Labs — Platform Landing Page</div>
+          <div class="project-desc">Animation-driven landing page featuring service breakdown, a product roadmap, scroll-triggered transitions, and FAQ interactions built with polished motion design.</div>
+          <div class="project-links"><a href="https://xaviaxalee.github.io/3aru/" target="_blank" class="project-link">Live Page →</a><a href="https://github.com/xaviaxalee" target="_blank" class="project-link">GitHub →</a></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-img"><div class="project-img-inner" style="background:linear-gradient(135deg,#150a20,#2a1040);"><img src="KHS.png" alt="" width="100%" style="margin-top: 13px;"></div></div>
+        <div class="project-body">
+          <div class="project-tags"><span class="project-tag">HTML5</span><span class="project-tag">CSS3</span><span class="project-tag">JavaScript</span></div>
+          <div class="project-title">Kode Hub Studio — Agency Website</div>
+          <div class="project-desc">Full agency marketing website with pricing tiers, testimonials, and service pages. Modern UI effects designed to maximise visual engagement and drive client conversions.</div>
+          <div class="project-links"><a href="https://xaviaxalee.github.io/kodehubstudio/" target="_blank" class="project-link">Live Site →</a><a href="https://github.com/xaviaxalee" target="_blank" class="project-link">GitHub →</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label reveal">Career</div>
+    <h2 class="section-title reveal reveal-delay-1">Work <span class="gradient-text">Experience</span></h2>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-date"><span>2023<br>– Present</span></div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-role">Freelance Full-Stack Web Developer</div>
+          <div class="timeline-company">Self-Employed / Remote — Global Clients</div>
+          <div class="timeline-desc"><ul>
+            <li>Build and deploy full-stack web applications for NGOs, educational institutions, and commercial clients using PHP, MySQL, and modern frontend technologies.</li>
+            <li>Developed a custom CMS blog platform for GDGI, enabling staff to manage all site content without technical assistance.</li>
+            <li>Engineered a role-based student portal for FCAB Ilorin covering authentication, course registration, and result management.</li>
+            <li>Managed full project lifecycle — requirements analysis, database architecture, development, testing, and deployment.</li>
+          </ul></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-date"><span>Jun 2022<br>– Present</span></div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-role">Frontend Developer / Instructor</div>
+          <div class="timeline-company">Pacific Computer & Management College · Calabar</div>
+          <div class="timeline-desc"><ul>
+            <li>Teach HTML, CSS, CorelDraw, and PowerPoint to 100+ students through structured technical training programmes.</li>
+            <li>Designed curriculum and training materials, improving student project completion rates by 30%.</li>
+            <li>Develop responsive landing pages and user interfaces for training and client projects.</li>
+            <li>Collaborate with developers to integrate JavaScript features and resolve frontend issues.</li>
+          </ul></div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-date"><span>2023<br>– 2025</span></div>
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-role">Data Analyst / Administrative Support</div>
+          <div class="timeline-company">RYBUG Consult · Hybrid (Contract)</div>
+          <div class="timeline-desc"><ul>
+            <li>Performed financial data cleaning and reconciliation using Excel for institutional clients.</li>
+            <li>Recovered missing funds during reconciliation for the University of Calabar Microfinance Bank.</li>
+            <li>Prepared analytical reports that streamlined financial review processes for institutional stakeholders.</li>
+          </ul></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-label reveal">Background</div>
+    <h2 class="section-title reveal reveal-delay-1">Education & <span class="gradient-text">Certifications</span></h2>
+    <div class="edu-grid">
+      <div class="edu-card reveal reveal-delay-1">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-degree">B.Sc. Computer Science</div>
+        <div class="edu-school">University of Calabar</div>
+        <div class="edu-year">Graduated 2020</div>
+      </div>
+      <div class="edu-card reveal reveal-delay-2">
+        <div class="edu-icon">💻</div>
+        <div class="edu-degree">Web Development with Angela Yu</div>
+        <div class="edu-school">Udemy</div>
+        <div class="edu-year">2022</div>
+      </div>
+      <div class="edu-card reveal reveal-delay-3">
+        <div class="edu-icon">📊</div>
+        <div class="edu-degree">Advanced Microsoft Excel for Data Analysis</div>
+        <div class="edu-school">RYBUG Consult</div>
+        <div class="edu-year">2024</div>
+      </div>
+      <div class="edu-card reveal reveal-delay-4">
+        <div class="edu-icon">🤝</div>
+        <div class="edu-degree">Soft Skills</div>
+        <div class="edu-school">Problem Solving · Communication · Time Management · Adaptability · Team Collaboration</div>
+        <div class="edu-year">Ongoing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal reveal-delay-1">Let's build something <span class="gradient-text">remarkable</span></h2>
+    <div class="contact-grid">
+      <div class="reveal reveal-delay-1">
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:2rem;font-size:0.95rem;">Have a project idea, need a reliable developer, or want to build something from scratch? I'm open to freelance work, full-time roles, and remote opportunities worldwide.</p>
+        <div class="social-links">
+          <a href="mailto:davideffanga02@gmail.com" class="social-link">
+            <span class="social-link-icon">📧</span>
+            <div><div class="social-link-label">Email</div><div class="social-link-sub">davideffanga02@gmail.com</div></div>
+          </a>
+          <a href="https://github.com/xaviaxalee" target="_blank" class="social-link">
+            <span class="social-link-icon">🐙</span>
+            <div><div class="social-link-label">GitHub</div><div class="social-link-sub">github.com/xaviaxalee</div></div>
+          </a>
+          <a href="tel:+2349123404002" class="social-link">
+            <span class="social-link-icon">📱</span>
+            <div><div class="social-link-label">Phone</div><div class="social-link-sub">+234 912 340 4002</div></div>
+          </a>
+          <a href="tel:+2348105099207" class="social-link">
+            <span class="social-link-icon">📞</span>
+            <div><div class="social-link-label">Alternate</div><div class="social-link-sub">+234 810 509 9207</div></div>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form reveal reveal-delay-2" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <input type="text" class="form-input" placeholder="Name" id="fname">
+          <label class="form-label" for="fname">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-input" placeholder="Email" id="femail">
+          <label class="form-label" for="femail">Email Address</label>
+        </div>
+        <div class="form-group">
+          <input type="text" class="form-input" placeholder="Subject" id="fsubject">
+          <label class="form-label" for="fsubject">Subject</label>
+        </div>
+        <div class="form-group">
+          <textarea class="form-textarea" placeholder="Message" id="fmessage"></textarea>
+          <label class="form-label" for="fmessage">Your Message</label>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;cursor:none;">
+          Send Message
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-text">© 2026 <span>David Effanga</span> · Full-Stack Web Developer · Calabar, Nigeria</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
